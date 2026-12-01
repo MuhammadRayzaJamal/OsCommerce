@@ -153,7 +153,7 @@
         $countries_array = ['countries_name' => $countries_values['countries_name']];
       }
     } else {
-      $countries = tep_db_query("SELECT countries_id, countries_name FROM countries ORDER BY countries_name");
+      $countries = tep_db_query("SELECT countries_id, countries_name FROM countries ORDER BY (countries_id = " . (defined('STORE_COUNTRY') ? (int)STORE_COUNTRY : 0) . ") DESC, countries_name");
       while ($countries_values = $countries->fetch_assoc()) {
         $countries_array[] = [
           'countries_id' => $countries_values['countries_id'],

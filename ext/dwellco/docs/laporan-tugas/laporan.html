@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Laporan Instalasi osCommerce</title>
+<style>
+  @page{size:A4;margin:18mm 16mm}
+  :root{--ink:#221c17;--muted:#6f655b;--gold:#8a6a3c;--line:#e3dbcf;--soft:#f6f2ec}
+  *{box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);font-size:11.5pt;line-height:1.55;margin:0;background:#fff}
+  .wrap{max-width:820px;margin:0 auto;padding:24px}
+  h1{font-size:24pt;margin:0 0 4px;font-weight:normal}
+  h2{font-size:15pt;font-weight:normal;margin:28px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);break-after:avoid}
+  h3{font-size:12pt;margin:18px 0 6px;break-after:avoid}
+  .eyebrow{font:600 8.5pt/1 Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .meta{width:100%;border-collapse:collapse;margin:16px 0 4px;font-size:10.5pt}
+  .meta td{padding:5px 8px;border-bottom:1px solid var(--line)}.meta td:first-child{width:34%;color:var(--muted)}
+  table.t{width:100%;border-collapse:collapse;font-size:10.5pt;margin:8px 0}
+  table.t th{text-align:left;font:600 8.5pt Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--ink);padding:6px}
+  table.t td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
+  .ok{color:#3f6b45;font-weight:bold}
+  ol li,ul li{margin-bottom:5px}
+  code{font-family:Menlo,Consolas,monospace;font-size:9.5pt;background:var(--soft);padding:1px 4px;border-radius:3px}
+  pre{font-family:Menlo,Consolas,monospace;font-size:8.8pt;line-height:1.5;background:#1d1915;color:#efe6d8;padding:12px 14px;border-radius:4px;white-space:pre-wrap;break-inside:avoid}
+  pre .c{color:#c9a46a}
+  figure{margin:12px 0 18px;break-inside:avoid}
+  figure img{width:100%;border:1px solid var(--line);border-radius:3px;display:block}
+  figure.hp img{width:38%;margin:0 auto}
+  figcaption{font-size:9.5pt;color:var(--muted);margin-top:5px;text-align:center}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .note{background:var(--soft);border-left:3px solid var(--gold);padding:10px 14px;font-size:10.5pt;margin:12px 0}
+  .pb{break-before:page}
+</style>
+</head>
+<body><div class="wrap">
+
+<span class="eyebrow">Laporan Tugas · E-Commerce</span>
+<h1>Instalasi osCommerce di XAMPP</h1>
+<p style="margin:0;color:var(--muted)">Toko daring <b>Dwell&amp;Co — Fine Home &amp; Living</b></p>
+
+<table class="meta">
+  <tr><td>Nama / NIM</td><td>…………………………………… / ………………………</td></tr>
+  <tr><td>Tanggal</td><td>17 Oktober 2026</td></tr>
+  <tr><td>Aplikasi</td><td>osCommerce (CE Phoenix) versi 1.0.7.18</td></tr>
+  <tr><td>Server lokal</td><td>XAMPP (macOS): Apache 2.4.56, PHP 8.0.28, MariaDB 10.4.28</td></tr>
+  <tr><td>Alamat toko</td><td><code>http://localhost/oscommerce/</code></td></tr>
+  <tr><td>Alamat admin</td><td><code>http://localhost/oscommerce/admin/</code></td></tr>
+  <tr><td>Database</td><td><code>oscommerce_db</code> (61 tabel)</td></tr>
+</table>
+
+<h2>1. Ringkasan pemenuhan tugas</h2>
+<table class="t">
+  <tr><th>Ketentuan tugas</th><th>Hasil</th><th>Bukti</th></tr>
+  <tr><td>Install osCommerce di XAMPP / Laragon</td><td class="ok">Terpenuhi</td><td>Folder <code>htdocs/oscommerce</code>, toko menjawab HTTP 200 (Gambar 2–7)</td></tr>
+  <tr><td>Buat database, misalnya <code>oscommerce_db</code></td><td class="ok">Terpenuhi</td><td>Database <code>oscommerce_db</code> berisi 61 tabel (Gambar 1)</td></tr>
+  <tr><td>Jalankan installer osCommerce</td><td class="ok">Terpenuhi</td><td>Tabel, konfigurasi, dan akun admin terbentuk; admin bisa masuk (Gambar 8–9)</td></tr>
+  <tr><td>Hapus folder <code>install</code></td><td class="ok">Terpenuhi</td><td><code>ls</code>: folder tidak ada; <code>/install/</code> menjawab HTTP 404</td></tr>
+  <tr><td>Atur izin <code>configure.php</code></td><td class="ok">Terpenuhi</td><td>Kedua file <code>configure.php</code> bermode <code>444</code> (hanya baca)</td></tr>
+</table>
+
+<h2>2. Langkah instalasi</h2>
+<ol>
+  <li><b>Menyiapkan server.</b> Membuka XAMPP Control Panel, lalu menjalankan modul <b>Apache</b> dan <b>MySQL</b>.</li>
+  <li><b>Menyalin berkas osCommerce.</b> Isi folder <code>catalog</code> dari paket CE Phoenix disalin ke <code>/Applications/XAMPP/xamppfiles/htdocs/oscommerce</code>, sehingga toko dapat dibuka di <code>http://localhost/oscommerce/</code>.</li>
+  <li><b>Membuat database.</b> Melalui phpMyAdmin (<code>http://localhost/phpmyadmin</code>) dibuat database baru bernama <code>oscommerce_db</code> dengan collation <code>utf8mb4_unicode_ci</code>.</li>
+  <li><b>Menjalankan installer.</b> Membuka <code>http://localhost/oscommerce/install/</code>, lalu mengisi:
+    <ul>
+      <li>Database server <code>localhost</code>, username <code>root</code>, password kosong (bawaan XAMPP), nama database <code>oscommerce_db</code>.</li>
+      <li>Alamat web <code>http://localhost/oscommerce/</code> dan direktori fisik di folder <code>htdocs</code>.</li>
+      <li>Nama toko, nama dan email pemilik, serta nama pengguna dan kata sandi administrator.</li>
+    </ul>
+    Installer membuat seluruh tabel, mengisi data awal, dan menulis <code>includes/configure.php</code> serta <code>admin/includes/configure.php</code>.</li>
+  <li><b>Menghapus folder install.</b> Setelah installer selesai, folder <code>install</code> dihapus supaya orang lain tidak dapat menjalankan ulang installer dan menimpa toko.</li>
+  <li><b>Mengamankan configure.php.</b> Izin kedua file diubah menjadi hanya-baca:
+    <pre>chmod 444 includes/configure.php admin/includes/configure.php</pre>
+    Peringatan keamanan di halaman admin pun hilang.</li>
+  <li><b>Pengaturan lanjutan.</b> Mengatur bahasa Indonesia sebagai bawaan, mata uang Rupiah, ongkos kirim, metode bayar di tempat (COD), lalu mengisi kategori dan produk.</li>
+</ol>
+
+<h3>Bukti dari terminal</h3>
+<pre><span class="c">$ ls -ld oscommerce oscommerce/install</span>
+ls: oscommerce/install: No such file or directory
+drwxr-xr-x@ 58 macpro  admin  1856 Oct 17 22:06 oscommerce
+
+<span class="c">$ ls -l oscommerce/includes/configure.php oscommerce/admin/includes/configure.php</span>
+-r--r--r--@ 1 macpro  admin  988 Oct 17 20:29 oscommerce/admin/includes/configure.php
+-r--r--r--@ 1 macpro  admin  670 Oct 17 20:29 oscommerce/includes/configure.php
+
+<span class="c">$ mysql -uroot -e "SELECT table_schema, COUNT(*) FROM information_schema.tables WHERE table_schema='oscommerce_db'"</span>
+oscommerce_db   61
+
+<span class="c">$ curl -o /dev/null -w "%{http_code}" http://localhost/oscommerce/</span>
+200
+<span class="c">$ curl -o /dev/null -w "%{http_code}" http://localhost/oscommerce/install/</span>
+404</pre>
+
+<figure><img src="img/01-phpmyadmin-1440.png" alt=""><figcaption>Gambar 1. Database <code>oscommerce_db</code> di phpMyAdmin beserta tabel-tabel hasil instalasi</figcaption></figure>
+
+<h2 class="pb">3. Hasil: halaman toko</h2>
+<p>Toko diberi tema khusus <i>Dwell&amp;Co</i> (warna gading, coklat tua, dan emas) dan seluruh teks berbahasa Indonesia. Tema dipasang lewat mekanisme <i>hook</i> osCommerce, tanpa mengubah berkas inti, sehingga aplikasi tetap mudah diperbarui.</p>
+<figure><img src="img/03-beranda-1440.png" alt=""><figcaption>Gambar 2. Beranda toko</figcaption></figure>
+<figure><img src="img/04-katalog-1440.png" alt=""><figcaption>Gambar 3. Katalog produk dengan filter kategori dan pengurutan</figcaption></figure>
+<figure><img src="img/05-produk-1440.png" alt=""><figcaption>Gambar 4. Halaman produk: pilihan ukuran, simpan ke favorit, dan pesan via WhatsApp</figcaption></figure>
+<div class="grid2">
+  <figure><img src="img/06-keranjang.png" alt=""><figcaption>Gambar 5. Keranjang dengan penanda gratis ongkir</figcaption></figure>
+  <figure><img src="img/07-pesanan-sukses.png" alt=""><figcaption>Gambar 6. Pesanan berhasil (bayar di tempat)</figcaption></figure>
+</div>
+<figure class="hp"><img src="img/12-hp-beranda-390.png" alt=""><figcaption>Gambar 7. Tampilan di ponsel (lebar 390 px)</figcaption></figure>
+
+<h2 class="pb">4. Hasil: panel admin</h2>
+<figure><img src="img/11-admin-login-1440.png" alt=""><figcaption>Gambar 8. Halaman masuk admin</figcaption></figure>
+<figure><img src="img/13-admin-dashboard.png" alt=""><figcaption>Gambar 9. Dashboard admin: ringkasan pendapatan, pesanan, katalog, dan stok</figcaption></figure>
+<div class="grid2">
+  <figure><img src="img/14-admin-katalog.png" alt=""><figcaption>Gambar 10. Kelola kategori &amp; produk</figcaption></figure>
+  <figure><img src="img/16-admin-kupon.png" alt=""><figcaption>Gambar 11. Kelola kode kupon</figcaption></figure>
+</div>
+
+<h2>5. Fitur tambahan di luar instalasi dasar</h2>
+<table class="t">
+  <tr><th>Fitur</th><th>Keterangan</th></tr>
+  <tr><td>Tema &amp; bahasa</td><td>Tema Dwell&amp;Co (terang/gelap), seluruh antarmuka berbahasa Indonesia, tampilan ramah ponsel</td></tr>
+  <tr><td>Belanja</td><td>Pencarian langsung, favorit, lihat cepat produk, zoom foto, produk terkait, dan riwayat produk yang dilihat</td></tr>
+  <tr><td>Promo</td><td>Harga coret dengan hitung mundur, gratis ongkir mulai Rp 250.000, dan kupon <code>SELAMATDATANG10</code> (diskon 10% untuk pembeli baru)</td></tr>
+  <tr><td>Pesanan</td><td>Bayar di tempat (COD), cek status pesanan tanpa login, dan pesan lewat WhatsApp</td></tr>
+  <tr><td>Admin</td><td>Dashboard ringkasan dan menu Katalog → Kupon</td></tr>
+</table>
+
+<h2>6. Pengujian</h2>
+<table class="t">
+  <tr><th>Skenario</th><th>Hasil</th></tr>
+  <tr><td>Tambah produk ke keranjang → daftar akun → pengiriman → pembayaran COD → konfirmasi → pesanan selesai</td><td class="ok">Berhasil</td></tr>
+  <tr><td>Belanja Rp 318.000 mendapat gratis ongkir; belanja Rp 149.000 dikenai ongkir Rp 20.000</td><td class="ok">Sesuai</td></tr>
+  <tr><td>Kupon SELAMATDATANG10: potongan Rp 31.800, total Rp 286.200; pemakaian kedua ditolak</td><td class="ok">Sesuai</td></tr>
+  <tr><td>Masuk admin, lihat dashboard, kelola katalog dan kupon</td><td class="ok">Berhasil</td></tr>
+  <tr><td>Folder <code>install</code> diakses lewat browser</td><td class="ok">404, tidak bisa diakses</td></tr>
+</table>
+<p class="note">Pengujian dijalankan otomatis di browser Chrome. Data uji (akun dan pesanan percobaan) dihapus kembali setelah pengujian, sehingga dashboard menunjukkan 0 pesanan.</p>
+
+<h2>7. Kesimpulan</h2>
+<p>osCommerce berhasil dipasang di XAMPP dengan database <code>oscommerce_db</code>. Langkah keamanan pascainstalasi sudah dilakukan: folder <code>install</code> dihapus dan <code>configure.php</code> dibuat hanya-baca. Toko berjalan normal dari memilih produk sampai pesanan selesai, dan pemilik dapat mengelola produk, pesanan, serta kupon dari panel admin.</p>
+
+</div></body>
+</html>

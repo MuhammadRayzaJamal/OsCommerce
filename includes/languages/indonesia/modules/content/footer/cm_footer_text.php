@@ -16,5 +16,5 @@
   define('MODULE_CONTENT_FOOTER_TEXT_HEADING_TITLE', 'Tentang Kami');
 
 
-  define('MODULE_CONTENT_FOOTER_TEXT_TEXT', '<p>Dwell&amp;Co adalah toko peralatan rumah dan dapur pilihan untuk hunian yang hangat, rapi, dan elegan.</p>');
+  define('MODULE_CONTENT_FOOTER_TEXT_TEXT', '<p>BilRay Atelier adalah toko tas pilihan untuk kerja, kuliah, dan bepergian: kuat, rapi, dan nyaman dipakai setiap hari.');
 

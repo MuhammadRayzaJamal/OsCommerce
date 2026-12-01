@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#eef1f5"/>
+<text x="60" y="96" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#aa5528" letter-spacing="4">UKURAN</text>
+<text x="60" y="150" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#14213d">Sling Crossbody</text>
+<g transform="translate(40 230) scale(.92)"><path d="M262 312 C236 96 564 96 538 312" fill="none" stroke="#b28c4f" stroke-width="24" stroke-linecap="round"/>
+<path d="M250 300 H550 Q600 300 600 350 V560 Q600 640 520 640 H280 Q200 640 200 560 V350 Q200 300 250 300 Z" fill="#cdb48c"/>
+<path d="M200 370 H600 V350 Q600 300 550 300 H250 Q200 300 200 350 Z" fill="#b28c4f" opacity=".35"/>
+<path d="M200 405 Q400 470 600 405" fill="none" stroke="#b28c4f" stroke-width="10" stroke-linecap="round"/>
+<circle cx="400" cy="448" r="22" fill="#e1d3bc"/><circle cx="400" cy="448" r="9" fill="#b28c4f"/>
+<path d="M232 560 H568" stroke="#fff" stroke-opacity=".45" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g>
+<g stroke="#14213d" stroke-width="3" fill="none"><path d="M120 790 H680"/><path d="M120 778 V802 M680 778 V802"/><path d="M730 300 V700"/><path d="M718 300 H742 M718 700 H742"/></g>
+<rect x="330" y="768" width="140" height="44" rx="6" fill="#eef1f5"/><text x="400" y="799" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#14213d">22 cm</text>
+<g transform="translate(730 500) rotate(-90)"><rect x="-70" y="-24" width="140" height="44" rx="6" fill="#eef1f5"/><text x="0" y="6" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#14213d">16 cm</text></g>
+<text x="60" y="900" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#2b3a5c">Lebar 22 cm  ·  Tinggi 16 cm  ·  Tebal 7 cm</text>
+<text x="60" y="944" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#55617a">Selisih ukuran 1–2 cm dapat terjadi karena pengukuran manual.</text>
+</svg>

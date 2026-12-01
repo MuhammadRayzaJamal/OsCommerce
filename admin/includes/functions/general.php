@@ -445,7 +445,7 @@
         'id' => '',
         'text' => $default];
     }
-    $countries_query = tep_db_query("SELECT countries_id AS id, countries_name AS text FROM countries ORDER BY countries_name");
+    $countries_query = tep_db_query("SELECT countries_id AS id, countries_name AS text FROM countries ORDER BY (countries_id = " . (defined('STORE_COUNTRY') ? (int)STORE_COUNTRY : 0) . ") DESC, countries_name");
     while ($country = $countries_query->fetch_assoc()) {
       $countries[] = $country;
     }

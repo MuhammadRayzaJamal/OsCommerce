@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000"><rect width="800" height="1000" fill="#eef1f5"/>
+<text x="60" y="96" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#aa5528" letter-spacing="4">PILIHAN WARNA</text>
+<text x="60" y="150" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#14213d">Pouch Serbaguna</text><g transform="translate(50 230) scale(0.425)"><rect width="800" height="800" rx="40" fill="#ecd2b8"/><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#c8693a"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#914b28" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#d48a66" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#d48a66"/><circle cx="400" cy="486" r="11" fill="#914b28"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g><text x="220" y="608" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Cognac</text><g transform="translate(410 230) scale(0.425)"><rect width="800" height="800" rx="40" fill="#c9d4e8"/><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#1d2e52"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#14213b" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#233864" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#233864"/><circle cx="400" cy="486" r="11" fill="#14213b"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g><text x="580" y="608" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Navy</text><g transform="translate(50 644) scale(0.425)"><rect width="800" height="800" rx="40" fill="#e6dac3"/><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#cdb48c"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#ad874b" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#e3d6c0" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#e3d6c0"/><circle cx="400" cy="486" r="11" fill="#ad874b"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g><text x="220" y="1022" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Sand</text><g transform="translate(410 644) scale(0.425)"><rect width="800" height="800" rx="40" fill="#d3dbc1"/><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#5d6e4b"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#424f36" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#71865b" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#71865b"/><circle cx="400" cy="486" r="11" fill="#424f36"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g><text x="580" y="1022" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Olive</text></svg>

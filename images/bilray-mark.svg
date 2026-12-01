@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BilRay Atelier">
+  <rect width="128" height="128" rx="30" fill="#14213d"/>
+  <!-- tali tas -->
+  <path d="M44 52 C44 24 84 24 84 52" fill="none" stroke="#e9d8c4" stroke-width="7" stroke-linecap="round"/>
+  <!-- badan tas -->
+  <path d="M30 52 H98 L106 104 Q106.6 110 100.6 110 H27.4 Q21.4 110 22 104 Z" fill="#c8693a"/>
+  <!-- jahitan -->
+  <path d="M38 66 H90" stroke="#14213d" stroke-opacity=".35" stroke-width="2.4" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <!-- monogram B -->
+  <path d="M55 74 h11 c7 0 11 3.4 11 8.4 c0 3.4-1.9 5.8-5 6.9 c4 1 6.4 3.7 6.4 7.6 c0 5.6-4.4 9.1-12.2 9.1 H55 Z M63 80.4 v6.2 h3.2 c2.6 0 4-1.1 4-3.1 s-1.4-3.1-4-3.1 Z M63 92.7 v7 h3.7 c3 0 4.6-1.2 4.6-3.5 s-1.6-3.5-4.6-3.5 Z" fill="#fbf6ee" fill-rule="evenodd" transform="translate(0 -6)"/>
+</svg>

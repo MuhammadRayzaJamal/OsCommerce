@@ -39,7 +39,7 @@ define('TEXT_ALL_CATEGORIES', 'Semua Kategori');
 define('TEXT_ALL_MANUFACTURERS', 'Semua Produsen');
 
 define('HEADING_SEARCH_HELP', 'Bantuan Pencarian');
-define('TEXT_SEARCH_HELP', 'Ketik nama produk atau kata kunci, misalnya <u>talenan</u> atau <u>lilin aromaterapi</u>.<br><br>Gunakan AND agar hasil memuat semua kata (<u>gelas AND kaca</u>), atau OR agar memuat salah satunya (<u>vas OR lilin</u>).<br><br>Apit dengan tanda kutip untuk mencari frasa persis, misalnya <u>"kayu jati"</u>.');
+define('TEXT_SEARCH_HELP', 'Ketik nama produk atau kata kunci, misalnya <u>tote</u> atau <u>sling bag</u>.<br><br>Gunakan AND agar hasil memuat semua kata (<u>gelas AND kaca</u>), atau OR agar memuat salah satunya (<u>vas OR lilin</u>).<br><br>Apit dengan tanda kutip untuk mencari frasa persis, misalnya <u>"kayu jati"</u>.');
 define('TEXT_CLOSE_WINDOW', '<u>Tutup Jendela</u> [x]');
 
 define('TEXT_NO_PRODUCTS', 'Tidak ada produk yang sesuai.');

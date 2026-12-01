@@ -23,6 +23,6 @@ define('TEXT_ALL_MANUFACTURERS', 'Semua Produsen');
 // seo
 if ( ($category_depth == 'top') && (!isset($_GET['manufacturers_id'])) ) {
   define('META_SEO_TITLE', 'Index Page Title');
-  define('META_SEO_DESCRIPTION', 'Dwell&Co Fine Home & Living: peralatan dapur, penyimpanan, dekorasi, dan perawatan rumah pilihan. Bayar di tempat (COD).');
+  define('META_SEO_DESCRIPTION', 'BilRay Atelier: tas pilihan untuk kerja, kuliah, dan bepergian. Tote, sling, ransel, dan clutch. Bayar di tempat (COD).');
 }
 

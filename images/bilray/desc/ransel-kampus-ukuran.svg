@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#eef1f5"/>
+<text x="60" y="96" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#aa5528" letter-spacing="4">UKURAN</text>
+<text x="60" y="150" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#14213d">Ransel Kampus 20L</text>
+<g transform="translate(40 230) scale(.92)"><path d="M340 180 C340 110 460 110 460 180" fill="none" stroke="#15223d" stroke-width="20" stroke-linecap="round"/>
+<path d="M300 200 H500 Q590 200 600 300 L620 600 Q624 672 552 672 H248 Q176 672 180 600 L200 300 Q210 200 300 200 Z" fill="#1d2e52"/>
+<path d="M232 420 H568 Q590 420 592 446 L598 600 Q600 640 560 640 H240 Q200 640 202 600 L208 446 Q210 420 232 420 Z" fill="#15223d" opacity=".42"/>
+<path d="M232 420 H568" stroke="#223762" stroke-width="8" stroke-linecap="round"/>
+<path d="M240 330 H560" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round"/>
+<rect x="372" y="500" width="56" height="30" rx="8" fill="#223762"/>
+<path d="M190 330 Q160 450 190 580" fill="none" stroke="#15223d" stroke-width="22" stroke-linecap="round"/>
+<path d="M610 330 Q640 450 610 580" fill="none" stroke="#15223d" stroke-width="22" stroke-linecap="round"/></g>
+<g stroke="#14213d" stroke-width="3" fill="none"><path d="M120 790 H680"/><path d="M120 778 V802 M680 778 V802"/><path d="M730 300 V700"/><path d="M718 300 H742 M718 700 H742"/></g>
+<rect x="330" y="768" width="140" height="44" rx="6" fill="#eef1f5"/><text x="400" y="799" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#14213d">30 cm</text>
+<g transform="translate(730 500) rotate(-90)"><rect x="-70" y="-24" width="140" height="44" rx="6" fill="#eef1f5"/><text x="0" y="6" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#14213d">44 cm</text></g>
+<text x="60" y="900" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#2b3a5c">Lebar 30 cm  ·  Tinggi 44 cm  ·  Tebal 14 cm</text>
+<text x="60" y="944" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#55617a">Selisih ukuran 1–2 cm dapat terjadi karena pengukuran manual.</text>
+</svg>

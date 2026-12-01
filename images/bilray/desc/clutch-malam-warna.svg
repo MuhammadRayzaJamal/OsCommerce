@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000"><rect width="800" height="1000" fill="#eef1f5"/>
+<text x="60" y="96" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#aa5528" letter-spacing="4">PILIHAN WARNA</text>
+<text x="60" y="150" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#14213d">Clutch Malam</text><g transform="translate(50 230) scale(0.425)"><rect width="800" height="800" rx="40" fill="#e4c9ce"/><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#7a2e3b"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#57212a" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#943847" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#943847"/><circle cx="400" cy="486" r="11" fill="#57212a"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g><text x="220" y="608" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Burgundy</text><g transform="translate(410 230) scale(0.425)"><rect width="800" height="800" rx="40" fill="#d3d8e2"/><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#242a36"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#191e26" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#2b3341" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#2b3341"/><circle cx="400" cy="486" r="11" fill="#191e26"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g><text x="580" y="608" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Hitam</text><g transform="translate(50 644) scale(0.425)"><rect width="800" height="800" rx="40" fill="#ecd2b8"/><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#c8693a"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#914b28" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#d48a66" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#d48a66"/><circle cx="400" cy="486" r="11" fill="#914b28"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g><text x="220" y="1022" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Cognac</text></svg>

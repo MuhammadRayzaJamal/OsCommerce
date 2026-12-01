@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#eef1f5"/>
+<text x="60" y="96" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#aa5528" letter-spacing="4">UKURAN</text>
+<text x="60" y="150" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#14213d">Pouch Serbaguna</text>
+<g transform="translate(40 230) scale(.92)"><path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V560 Q650 610 600 610 H200 Q150 610 150 560 Z" fill="#c8693a"/>
+<path d="M150 360 Q150 320 190 320 H610 Q650 320 650 360 V440 Q400 520 150 440 Z" fill="#914b28" opacity=".4"/>
+<path d="M150 440 Q400 520 650 440" fill="none" stroke="#d48a66" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<circle cx="400" cy="486" r="26" fill="#d48a66"/><circle cx="400" cy="486" r="11" fill="#914b28"/>
+<path d="M190 570 H610" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/></g>
+<g stroke="#14213d" stroke-width="3" fill="none"><path d="M120 790 H680"/><path d="M120 778 V802 M680 778 V802"/><path d="M730 300 V700"/><path d="M718 300 H742 M718 700 H742"/></g>
+<rect x="330" y="768" width="140" height="44" rx="6" fill="#eef1f5"/><text x="400" y="799" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#14213d">24 cm</text>
+<g transform="translate(730 500) rotate(-90)"><rect x="-70" y="-24" width="140" height="44" rx="6" fill="#eef1f5"/><text x="0" y="6" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#14213d">14 cm</text></g>
+<text x="60" y="900" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#2b3a5c">Lebar 24 cm  ·  Tinggi 14 cm  ·  Tebal 3 cm</text>
+<text x="60" y="944" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#55617a">Selisih ukuran 1–2 cm dapat terjadi karena pengukuran manual.</text>
+</svg>

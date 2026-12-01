@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000"><rect width="800" height="1000" fill="#eef1f5"/>
+<text x="60" y="96" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#aa5528" letter-spacing="4">PILIHAN WARNA</text>
+<text x="60" y="150" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#14213d">Ransel Kampus 20L</text><g transform="translate(50 230) scale(0.425)"><rect width="800" height="800" rx="40" fill="#c9d4e8"/><path d="M340 180 C340 110 460 110 460 180" fill="none" stroke="#15223d" stroke-width="20" stroke-linecap="round"/>
+<path d="M300 200 H500 Q590 200 600 300 L620 600 Q624 672 552 672 H248 Q176 672 180 600 L200 300 Q210 200 300 200 Z" fill="#1d2e52"/>
+<path d="M232 420 H568 Q590 420 592 446 L598 600 Q600 640 560 640 H240 Q200 640 202 600 L208 446 Q210 420 232 420 Z" fill="#15223d" opacity=".42"/>
+<path d="M232 420 H568" stroke="#223762" stroke-width="8" stroke-linecap="round"/>
+<path d="M240 330 H560" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round"/>
+<rect x="372" y="500" width="56" height="30" rx="8" fill="#223762"/>
+<path d="M190 330 Q160 450 190 580" fill="none" stroke="#15223d" stroke-width="22" stroke-linecap="round"/>
+<path d="M610 330 Q640 450 610 580" fill="none" stroke="#15223d" stroke-width="22" stroke-linecap="round"/></g><text x="220" y="608" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Navy</text><g transform="translate(410 230) scale(0.425)"><rect width="800" height="800" rx="40" fill="#d3dbc1"/><path d="M340 180 C340 110 460 110 460 180" fill="none" stroke="#455238" stroke-width="20" stroke-linecap="round"/>
+<path d="M300 200 H500 Q590 200 600 300 L620 600 Q624 672 552 672 H248 Q176 672 180 600 L200 300 Q210 200 300 200 Z" fill="#5d6e4b"/>
+<path d="M232 420 H568 Q590 420 592 446 L598 600 Q600 640 560 640 H240 Q200 640 202 600 L208 446 Q210 420 232 420 Z" fill="#455238" opacity=".42"/>
+<path d="M232 420 H568" stroke="#6f8459" stroke-width="8" stroke-linecap="round"/>
+<path d="M240 330 H560" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round"/>
+<rect x="372" y="500" width="56" height="30" rx="8" fill="#6f8459"/>
+<path d="M190 330 Q160 450 190 580" fill="none" stroke="#455238" stroke-width="22" stroke-linecap="round"/>
+<path d="M610 330 Q640 450 610 580" fill="none" stroke="#455238" stroke-width="22" stroke-linecap="round"/></g><text x="580" y="608" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Olive</text><g transform="translate(50 644) scale(0.425)"><rect width="800" height="800" rx="40" fill="#d3d8e2"/><path d="M340 180 C340 110 460 110 460 180" fill="none" stroke="#1a1f28" stroke-width="20" stroke-linecap="round"/>
+<path d="M300 200 H500 Q590 200 600 300 L620 600 Q624 672 552 672 H248 Q176 672 180 600 L200 300 Q210 200 300 200 Z" fill="#242a36"/>
+<path d="M232 420 H568 Q590 420 592 446 L598 600 Q600 640 560 640 H240 Q200 640 202 600 L208 446 Q210 420 232 420 Z" fill="#1a1f28" opacity=".42"/>
+<path d="M232 420 H568" stroke="#2b3240" stroke-width="8" stroke-linecap="round"/>
+<path d="M240 330 H560" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round"/>
+<rect x="372" y="500" width="56" height="30" rx="8" fill="#2b3240"/>
+<path d="M190 330 Q160 450 190 580" fill="none" stroke="#1a1f28" stroke-width="22" stroke-linecap="round"/>
+<path d="M610 330 Q640 450 610 580" fill="none" stroke="#1a1f28" stroke-width="22" stroke-linecap="round"/></g><text x="220" y="1022" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Hitam</text></svg>

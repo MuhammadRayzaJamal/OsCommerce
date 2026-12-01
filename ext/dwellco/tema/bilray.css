@@ -1,0 +1,294 @@
+/* =====================================================================
+   BilRay Atelier — lapisan tema v2 (dimuat SETELAH dwellco.css)
+   Arah: toko online fungsional bergaya marketplace (cari dulu, pintasan,
+   banner geser, grid padat, kartu foto-pertama). Warna: navy + cognac.
+   Tanpa gradien/cahaya dekoratif; sudut kecil; huruf Plus Jakarta Sans.
+   ===================================================================== */
+
+/* ---------- 1. Token ---------- */
+:root{
+  --bg:#eef1f5;--surface:#ffffff;--soft:#e6eaf0;--soft2:#d9e0ea;--border:#d6dde8;--border2:#c3ccda;
+  --ink:#14213d;--ink2:#2b3a5c;--muted:#55617a;
+  --gold:#aa5528;--gold-d:#8f4520;
+  --danger:#c0392b;--ok:#2f7d5b;
+  --serif:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --sans:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --r:10px;--wrap:1320px;--t:.18s ease;--shadow:0 8px 24px rgba(20,33,61,.12);
+  --navy:#14213d;--navy2:#1d2e52;color-scheme:light;
+}
+html.dark{
+  --bg:#0b1220;--surface:#121b2e;--soft:#18233b;--soft2:#1f2c48;--border:#25324e;--border2:#33425f;
+  --ink:#eef1f7;--ink2:#d3dae8;--muted:#93a0ba;--gold:#e08a58;--gold-d:#f0a577;
+  --shadow:0 8px 24px rgba(0,0,0,.45);--navy:#18233b;--navy2:#1f2c48;color-scheme:dark;
+}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:15px}
+h1,h2,h3,h4{font-family:var(--sans);font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+#bodyContent>h1,#bodyContent .row>[class*=col-sm-12]>h1,#bodyContent h1.display-4{font-family:var(--sans)!important;font-size:30px!important;font-weight:800!important}
+:focus-visible{outline:3px solid rgba(224,138,88,.7);outline-offset:2px;border-radius:6px}
+
+/* ---------- 2. Tombol & formulir ---------- */
+.btn,.dw-btn{border-radius:8px;height:44px;padding:0 22px;text-transform:none;letter-spacing:0;font-size:14px;font-weight:700}
+.btn-sm,.dw-btn-sm{height:36px;padding:0 14px;font-size:13px}
+.btn-success,.btn-primary,.btn-info,.btn-warning,.dw-btn{background:var(--gold);border-color:var(--gold);color:#fff!important}
+.btn-success:hover,.btn-primary:hover,.btn-info:hover,.btn-warning:hover,.dw-btn:hover{background:var(--gold-d);border-color:var(--gold-d);color:#fff!important}
+html.dark .btn-success,html.dark .btn-primary,html.dark .btn-info,html.dark .btn-warning,html.dark .dw-btn{background:var(--gold);border-color:var(--gold);color:#0b1220!important}
+.btn-light,.btn-secondary,.btn-outline-secondary,.btn-outline-primary{border:1.5px solid var(--ink);color:var(--ink)!important;background:transparent}
+.btn-light:hover,.btn-secondary:hover,.btn-outline-secondary:hover,.btn-outline-primary:hover{background:var(--ink);color:var(--bg)!important}
+.form-control,.custom-select{border-radius:8px;border:1.5px solid var(--border2);height:46px}
+.form-control:focus,.custom-select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(170,85,40,.18)}
+.form-control::placeholder{color:var(--muted);opacity:.9}
+.dropdown-menu,.pagination .page-link{border-radius:10px}
+.dw-link{text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:700;border-bottom:0;color:var(--gold-d)}
+.dw-link:hover{text-decoration:underline}
+html.dark .dw-link{color:var(--gold)}
+
+/* ---------- 3. Bar pengumuman ---------- */
+.dw-announce{background:var(--navy);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:0;text-transform:none;padding:8px 16px}
+html.dark .dw-announce{background:#0f1830}
+.dw-announce a{color:#fff!important;text-decoration:underline}
+.dw-announce .dw-sep{opacity:.5}
+
+/* ---------- 4. Header: logo + kolom cari + ikon ---------- */
+.dw-header{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--surface);border-bottom:1px solid var(--border)}
+html.dark .dw-header{background:var(--surface)}
+.dw-head-in{max-width:var(--wrap);height:68px;padding:0 24px;display:grid;grid-template-columns:auto minmax(260px,1fr) auto;gap:20px;align-items:center}
+.dw-head-left{display:none}
+.dw-head-links{display:none}
+.dw-brand{grid-column:1}
+.dw-brand img{width:42px;height:42px;border-radius:10px;box-shadow:none;object-fit:contain}
+.dw-brand b{font-family:var(--sans);font-size:22px;font-weight:800;letter-spacing:-.03em}
+.dw-brand small{font-size:9px;font-weight:800;letter-spacing:.34em;color:var(--gold)}
+.dw-head-right{grid-column:3;gap:2px}
+.dw-ico{border-radius:10px}
+.dw-ico:hover{background:var(--soft)}
+.dw-count{background:var(--gold-d);color:#fff;border-radius:99px}
+html.dark .dw-count{background:var(--gold);color:#0b1220}
+#dw-search-toggle{display:none}
+.dw-searchbar{position:relative;grid-column:2;display:flex;align-items:center;gap:0;max-width:none;margin:0;padding:0;height:44px;border:2px solid var(--navy);border-radius:10px;background:var(--surface);overflow:visible}
+html.dark .dw-searchbar{border-color:var(--border2)}
+.dw-searchbar i{position:absolute;left:14px;color:var(--muted)}
+.dw-searchbar input{flex:1;height:100%;border:0;background:none;padding:0 14px 0 40px;font-family:var(--sans);font-size:14.5px;color:var(--ink);outline:0}
+.dw-searchbar input::placeholder{color:var(--muted);opacity:.95}
+.dw-searchbar button{height:100%;padding:0 22px;border:0;border-radius:0 7px 7px 0;background:var(--navy);color:#fff;font:700 14px var(--sans);text-transform:none;letter-spacing:0;cursor:pointer}
+html.dark .dw-searchbar button{background:var(--gold);color:#0b1220}
+.dw-catnav{background:var(--surface);border-top:1px solid var(--border)}
+.dw-catnav-in{justify-content:flex-start;gap:4px;height:46px;max-width:var(--wrap);padding:0 24px}
+.dw-catnav a{padding:6px 12px;border-radius:6px;font-size:13.5px;font-weight:600;letter-spacing:0;text-transform:none;background:none;color:var(--ink2)}
+.dw-catnav a::after{display:none}
+.dw-catnav a:hover{background:var(--soft)}
+.dw-catnav a.on{background:var(--soft);color:var(--ink);box-shadow:inset 0 -2px 0 var(--gold)}
+@media(max-width:992px){
+  .dw-head-in{grid-template-columns:auto 1fr auto;gap:8px;height:60px;padding:0 12px}
+  .dw-head-left{display:flex;grid-column:1}
+  .dw-brand{grid-column:2;justify-self:start}
+  .dw-head-right{grid-column:3}
+  #dw-search-toggle{display:inline-flex}
+  .dw-searchbar{display:none;grid-column:1/-1;grid-row:2;margin:0 0 10px}
+  .dw-searchbar.open{display:flex}
+}
+
+/* ---------- 5. Beranda ---------- */
+.dw-home-block{padding-top:18px}
+.dw-section{margin-top:34px}
+.dw-sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.dw-sec-head h2{font-size:21px;margin:0;display:flex;align-items:center;gap:10px}
+.dw-sec-head h2::before{content:"";width:4px;height:20px;border-radius:2px;background:var(--gold)}
+
+/* pintasan */
+.dw-quick{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px}
+.dw-quick a{display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 4px;border-radius:10px;color:var(--ink2);font-size:12.5px;font-weight:600;text-align:center;transition:background var(--t)}
+.dw-quick a:hover{background:var(--soft);color:var(--ink)}
+.dw-quick a i{width:42px;height:42px;border-radius:10px;background:var(--soft);color:var(--navy);display:inline-flex;align-items:center;justify-content:center;font-size:17px}
+html.dark .dw-quick a i{color:var(--gold)}
+.dw-quick a:hover i{background:var(--navy);color:#fff}
+
+/* banner geser */
+.dw-banners{position:relative;margin-top:14px}
+.dw-ban-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.dw-ban-track::-webkit-scrollbar{display:none}
+.dw-ban{flex:0 0 calc(50% - 7px);scroll-snap-align:start;min-height:176px;border-radius:14px;padding:24px 26px;display:flex;align-items:center;justify-content:space-between;gap:12px;overflow:hidden;color:#fff!important}
+.dw-ban-1{background:var(--navy)}
+.dw-ban-2{background:#a8532a}
+.dw-ban-3{background:#2b3a5c}
+html.dark .dw-ban-1{background:#18233b}html.dark .dw-ban-2{background:#8f4520}html.dark .dw-ban-3{background:#1f2c48}
+.dw-ban small{display:inline-block;padding:3px 9px;border-radius:5px;background:rgba(255,255,255,.18);font-size:11px;font-weight:800;letter-spacing:.08em}
+.dw-ban h3{margin:10px 0 14px;font-size:22px;line-height:1.25;font-weight:800;color:#fff;max-width:290px}
+.dw-ban h3 b{background:rgba(255,255,255,.2);padding:0 6px;border-radius:4px}
+.dw-ban .dw-btn{height:38px;padding:0 18px;background:#fff;border-color:#fff;color:var(--navy)!important;font-size:13px}
+.dw-ban img{flex:none;width:150px;height:150px;object-fit:cover;border-radius:12px}
+.dw-ban-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:var(--surface);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;z-index:2}
+.dw-ban-nav.prev{left:-12px}.dw-ban-nav.next{right:-12px}
+
+/* kategori */
+.dw-catrow{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.dw-catrow::-webkit-scrollbar{display:none}
+.dw-catrow a{flex:none;width:112px;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--ink)}
+.dw-catrow .dw-cat-img{width:112px;height:112px;aspect-ratio:auto;border-radius:12px;border:1px solid var(--border);background:var(--soft);overflow:hidden}
+.dw-catrow .dw-cat-img img{width:100%;height:100%;object-fit:cover}
+.dw-catrow .dw-cat-name{margin:0;font-family:var(--sans);font-size:13px;font-weight:700;text-align:center}
+.dw-catrow a:hover .dw-cat-img{border-color:var(--gold)}
+
+/* tab kategori */
+.dw-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;border:0;margin:0 0 14px;padding:0}
+.dw-tabs button{flex:none;border:1px solid var(--border2);border-radius:8px;background:var(--surface);color:var(--ink2);padding:8px 14px;font:700 13px var(--sans);letter-spacing:0;text-transform:none}
+.dw-tabs button:hover{border-color:var(--ink)}
+.dw-tabs button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+html.dark .dw-tabs button.on{background:var(--gold);border-color:var(--gold);color:#0b1220}
+
+/* ---------- 6. Kartu produk (marketplace) ---------- */
+.dw-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.dw-rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 56px)/5);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.dw-rail .dw-card{scroll-snap-align:start}
+.dw-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:0;overflow:hidden;color:var(--ink);transition:box-shadow .2s,transform .2s,border-color .2s}
+.dw-card:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--border2)}
+.dw-card-img{position:relative;aspect-ratio:1/1;border-radius:0;background:var(--soft);overflow:hidden}
+.dw-card-img img{width:100%;height:100%;object-fit:cover}
+.dw-card:hover .dw-card-img img{transform:scale(1.04)}
+.dw-badge{left:auto;right:0;top:10px;border-radius:6px 0 0 6px;background:var(--gold-d);color:#fff;font-size:12px;font-weight:800;letter-spacing:0;padding:4px 9px}
+html.dark .dw-badge{background:var(--gold);color:#0b1220}
+.dw-heart{left:8px;right:auto;top:8px;border-radius:50%;width:32px;height:32px}
+.dw-stock{left:0;bottom:0;border-radius:0 6px 0 0;background:var(--surface);color:var(--ink);font-size:11px;font-weight:800;letter-spacing:0;text-transform:none;padding:4px 10px}
+.dw-stock.out{inset:0;border-radius:0;display:flex;align-items:center;justify-content:center;background:rgba(20,33,61,.55);color:#fff;font-size:14px}
+.dw-card-body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;text-align:left}
+.dw-card-eyebrow{font-size:11px;font-weight:700;letter-spacing:.02em;text-transform:none;color:var(--muted);margin:0}
+.dw-card-title{font-family:var(--sans);font-size:13.5px;font-weight:500;line-height:1.4;margin:0;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.dw-card-price{margin:2px 0 0;font-size:12px;color:var(--muted);display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.dw-price{font-size:17px;font-weight:800;color:var(--ink)}
+.dw-old{font-size:12px;color:var(--muted);margin:0}
+.dw-save{align-self:flex-start;font-size:11.5px;font-weight:800;color:var(--gold-d);background:rgba(170,85,40,.1);border-radius:4px;padding:2px 7px}
+html.dark .dw-save{color:var(--gold);background:rgba(224,138,88,.14)}
+.dw-card-meta{display:flex;justify-content:space-between;gap:8px;margin:2px 0 0;font-size:11.5px;color:var(--muted)}
+.dw-card-meta i{margin-right:3px}
+.card.is-product{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:0;overflow:hidden}
+.card.is-product .card-img-top{aspect-ratio:1/1;border-radius:0}
+.card.is-product .card-title,.card.is-product .card-title a{font-family:var(--sans);font-size:13.5px;font-weight:500}
+.card.is-product .card-text,.card.is-product .card-body h6{font-weight:800;color:var(--ink)!important}
+@media(max-width:1200px){.dw-grid{grid-template-columns:repeat(4,1fr)}.dw-rail{grid-auto-columns:calc((100% - 42px)/4)}}
+@media(max-width:992px){.dw-grid{grid-template-columns:repeat(3,1fr)}.dw-rail{grid-auto-columns:calc((100% - 28px)/3)}.dw-quick{grid-template-columns:repeat(4,1fr);row-gap:2px}.dw-ban{flex-basis:78%}.dw-ban-nav{display:none}}
+@media(max-width:640px){.dw-grid{grid-template-columns:repeat(2,1fr);gap:10px}.dw-rail{grid-auto-columns:46%;gap:10px}.dw-ban{flex-basis:88%;min-height:150px;padding:18px}.dw-ban img{width:96px;height:96px}.dw-ban h3{font-size:18px}.dw-sec-head h2{font-size:18px}.dw-catrow a,.dw-catrow .dw-cat-img{width:92px}.dw-catrow .dw-cat-img{height:92px}}
+
+/* ---------- 7. Footer ---------- */
+.dw-ticker{background:var(--surface);border-top:1px solid var(--border);margin-top:40px}
+.dw-ticker a{color:var(--ink)!important;font-size:13.5px;font-weight:600}
+.dw-ticker small{color:var(--muted);font-size:12px;letter-spacing:0}
+.dw-ticker b{font-family:var(--sans);font-weight:800;color:var(--ink)}
+.dw-footer{background:#0f1a30;color:#c5cee0}
+html.dark .dw-footer{background:#080e1b}
+.dw-f-logo b{font-family:var(--sans);font-size:24px;font-weight:800;letter-spacing:-.03em}
+.dw-f-logo small{color:#e08a58;letter-spacing:.34em;font-weight:800}
+.dw-f-logo img{border-radius:12px;box-shadow:none;object-fit:contain}
+.dw-f-brand p,.dw-f-col a{color:#9eabc5}.dw-f-col a:hover{color:#fff}
+.dw-f-contact i{color:#e08a58}.dw-f-contact li,.dw-f-contact a{color:#c5cee0}
+.dw-f-col h3{font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.12em;color:#fff}
+.dw-f-cta{border-radius:8px}
+.dw-f-bottom{color:#7f8da9}
+
+/* ---------- 8. Halaman informasi ---------- */
+.dw-p-shipping #bodyContent,.dw-p-conditions #bodyContent,.dw-p-privacy #bodyContent,.dw-p-cookie_usage #bodyContent{max-width:820px;margin:28px auto 0;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:34px 38px}
+.dw-p-shipping #bodyContent p,.dw-p-conditions #bodyContent p,.dw-p-privacy #bodyContent p,.dw-p-cookie_usage #bodyContent p{font-size:15.5px;line-height:1.75;color:var(--ink2)}
+@media(max-width:640px){.dw-p-shipping #bodyContent,.dw-p-conditions #bodyContent,.dw-p-privacy #bodyContent,.dw-p-cookie_usage #bodyContent{padding:22px 18px}}
+
+/* ---------- 9. Dropdown tema ---------- */
+.dw-themebox{position:fixed;right:20px;bottom:20px;z-index:1050;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+#dw-theme{position:static;width:46px;height:46px;border-radius:12px;border:1px solid var(--border2);background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+#dw-theme:hover,#dw-theme[aria-expanded=true]{color:var(--gold);border-color:var(--gold)}
+.dw-thememenu{min-width:176px;padding:6px;border-radius:12px;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);animation:dw-pop .16s ease-out}
+.dw-thememenu[hidden]{display:none}
+.dw-thememenu button{display:flex;align-items:center;gap:12px;width:100%;height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--ink2);font:600 14px var(--sans);cursor:pointer;text-align:left}
+.dw-thememenu button i{width:18px;text-align:center;color:var(--muted)}
+.dw-thememenu button span{flex:1}
+.dw-thememenu button em{font-size:11px;color:var(--gold);opacity:0}
+.dw-thememenu button:hover{background:var(--soft)}
+.dw-thememenu button.on{color:var(--ink);background:var(--soft)}.dw-thememenu button.on i{color:var(--gold)}.dw-thememenu button.on em{opacity:1}
+@keyframes dw-pop{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+html.dw-theming,html.dw-theming *,html.dw-theming *::before,html.dw-theming *::after{transition:background-color .28s ease,color .28s ease,border-color .28s ease,box-shadow .28s ease,fill .28s ease!important}
+.dw-has-sticky .dw-themebox{bottom:92px}.dw-has-bottomnav .dw-themebox{bottom:84px}
+@media(prefers-reduced-motion:reduce){html.dw-theming,html.dw-theming *{transition:none!important}.dw-thememenu{animation:none}}
+
+/* ---------- 10. Halaman produk (PDP) ---------- */
+body.dw-p-product_info #bodyContent>*:not(.dw-pdp){display:none!important}
+body.dw-p-product_info .dw-stickybuy,body.dw-p-product_info .dw-related{display:none!important}
+.dw-pdp [id]{scroll-margin-top:150px}
+.dw-pdp-msg{margin:12px 0}
+.dw-pdp-tabs{position:sticky;top:0;z-index:20;display:flex;gap:4px;margin:0 -2px 14px;padding:0 2px;background:var(--bg);border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
+.dw-pdp-tabs::-webkit-scrollbar{display:none}
+.dw-pdp-tabs a{flex:none;padding:12px 14px;font-size:14px;font-weight:700;color:var(--muted);border-bottom:3px solid transparent}
+.dw-pdp-tabs a.on,.dw-pdp-tabs a:hover{color:var(--ink);border-bottom-color:var(--gold)}
+.dw-crumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-bottom:14px}
+.dw-crumb a{color:var(--muted)}.dw-crumb a:hover{color:var(--ink)}
+.dw-crumb i{font-size:9px}
+.dw-crumb span{color:var(--ink2);font-weight:600}
+.dw-pdp-grid{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr) 320px;gap:26px;align-items:start}
+.dw-pdp-main{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--soft);aspect-ratio:1/1}
+.dw-pdp-main img{width:100%;height:100%;object-fit:cover;display:block}
+.dw-pdp-off{position:absolute;right:0;top:14px;background:var(--gold-d);color:#fff;font-weight:800;font-size:13px;padding:5px 11px;border-radius:6px 0 0 6px}
+html.dark .dw-pdp-off{background:var(--gold);color:#0b1220}
+.dw-thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.dw-thumb{flex:none;width:64px;height:64px;padding:0;border:2px solid var(--border);border-radius:8px;overflow:hidden;background:var(--soft);cursor:pointer}
+.dw-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.dw-thumb.on,.dw-thumb:hover{border-color:var(--gold)}
+.dw-pdp-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dw-pdp-price strong{font-size:30px;font-weight:800;color:var(--gold-d);letter-spacing:-.02em}
+html.dark .dw-pdp-price strong{color:var(--gold)}
+.dw-pdp-price s{font-size:15px;color:var(--muted)}
+.dw-pdp-title{font-size:21px!important;line-height:1.35;font-weight:700!important;margin:8px 0 8px!important;letter-spacing:-.01em}
+.dw-pdp-meta{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 16px;font-size:13px;color:var(--muted)}
+.dw-pdp-meta i{margin-right:4px;color:var(--gold)}
+.dw-opt{margin:0 0 16px}
+.dw-opt-h{font-size:14px;font-weight:600;color:var(--ink2);margin-bottom:8px}
+.dw-opt-h b{color:var(--ink)}
+.dw-vchips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dw-vchip{text-transform:none;letter-spacing:0;display:flex;align-items:center;gap:10px;padding:7px 10px;border:1.5px solid var(--border2);border-radius:8px;background:var(--surface);color:var(--ink);font:600 13.5px var(--sans);text-align:left;cursor:pointer;min-height:44px}
+.dw-vchip img{width:28px;height:28px;border-radius:6px;object-fit:cover;flex:none}
+.dw-vchip span{display:flex;flex-direction:column;line-height:1.2}
+.dw-vchip small{font-size:11px;font-weight:600;color:var(--muted)}
+.dw-vchip:hover{border-color:var(--ink)}
+.dw-vchip.on{border-color:var(--gold);box-shadow:0 0 0 2px rgba(170,85,40,.22);background:var(--surface)}
+.dw-ship{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);margin:4px 0 20px}
+.dw-ship>i{color:var(--ok);margin-top:3px}
+.dw-ship b{display:block;font-size:14px}.dw-ship span{font-size:12.5px;color:var(--muted)}
+.dw-pdp-sec{margin:0 0 22px;padding-top:18px;border-top:1px solid var(--border)}
+.dw-pdp-sec h2{font-size:18px;margin:0 0 12px}
+.dw-muted{color:var(--muted)}
+.dw-store{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);margin:0 0 22px}
+.dw-store-logo img{display:block;border-radius:10px}
+.dw-store-t{flex:1;display:flex;flex-direction:column}.dw-store-t b{font-size:15px}.dw-store-t span{font-size:12.5px;color:var(--muted)}
+.dw-specs{margin:0;display:grid;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface)}
+.dw-spec{display:grid;grid-template-columns:170px 1fr;gap:12px;padding:10px 14px;border-bottom:1px solid var(--border);font-size:14px}
+.dw-spec:last-child{border-bottom:0}.dw-spec:nth-child(even){background:var(--soft)}
+.dw-spec dt{font-weight:600;color:var(--muted)}.dw-spec dd{margin:0;color:var(--ink)}
+.dw-desc{font-size:14.5px;line-height:1.7;color:var(--ink2)}
+.dw-desc h4{font-size:15px;margin:16px 0 6px}
+.dw-desc ul{margin:0 0 6px;padding-left:20px}
+.dw-desc-imgs{display:grid;gap:12px;margin:0 0 16px}
+.dw-desc-imgs img{width:100%;height:auto;border-radius:10px;border:1px solid var(--border);background:var(--soft);display:block}
+.dw-desc img{max-width:100%;height:auto;border-radius:10px}
+.dw-desc.clamp{max-height:540px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.dw-desc-more{background:none;border:0;padding:8px 0;cursor:pointer}
+.dw-pdp-buy{position:sticky;top:96px;padding:18px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+.dw-pdp-buy h2{font-size:16px;margin:0 0 14px}
+.dw-buy-sum{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.dw-buy-sum img{width:56px;height:56px;border-radius:8px;object-fit:cover;background:var(--soft)}
+.dw-buy-sum b{display:block;font-size:14px}.dw-buy-sum span{font-size:12.5px;color:var(--muted)}
+.dw-qty-row,.dw-sub-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-size:14px}
+.dw-sub-row b{font-size:19px;font-weight:800}
+.dw-qty{display:flex;align-items:center;border:1.5px solid var(--border2);border-radius:8px;overflow:hidden}
+.dw-qty button{width:36px;height:36px;border:0;background:var(--soft);color:var(--ink);font-size:18px;cursor:pointer}
+.dw-qty input{width:46px;height:36px;border:0;text-align:center;font:700 14px var(--sans);background:var(--surface);color:var(--ink);-moz-appearance:textfield}
+.dw-qty input::-webkit-outer-spin-button,.dw-qty input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.dw-buy-btns{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;margin-bottom:8px}
+.dw-buy-btns .btn{white-space:nowrap;padding:0 12px;font-size:13px;min-width:0}
+.dw-buy-mini{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+.dw-buy-mini button{background:none;border:0;padding:0;font:600 13px var(--sans);color:var(--ink2);cursor:pointer}
+.dw-buy-mini button.on i{color:var(--danger)}
+.dw-pdp-bar{display:none}
+@media(max-width:1100px){.dw-pdp-grid{grid-template-columns:minmax(0,380px) minmax(0,1fr)}.dw-pdp-buy{grid-column:1/-1;position:static}}
+@media(max-width:760px){
+  .dw-pdp-grid{grid-template-columns:1fr}
+  .dw-spec{grid-template-columns:120px 1fr}
+  .dw-pdp-buy{display:none}
+  .dw-pdp{padding-bottom:76px}
+  .dw-pdp-bar{display:grid;grid-template-columns:48px 1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:1060;padding:10px 12px;background:var(--surface);border-top:1px solid var(--border)}
+  .dw-pdp-bar .btn{height:46px;padding:0 10px}
+  .dw-themebox{bottom:84px}
+}

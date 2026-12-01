@@ -100,16 +100,21 @@
 
       $state = null;
       $zones = null;
+      // BilRay: tanpa data pelanggan / negara kosong, pakai negara utama toko (Indonesia) agar provinsi tampil sebagai dropdown
+      $country_id = defined('STORE_COUNTRY') ? (int)STORE_COUNTRY : 0;
       if (isset($customer_details) && is_array($customer_details)) {
         $state = $this->get('state', $customer_details);
-        $country_id = $GLOBALS['customer_data']->get('country_id', $customer_details);
-
+        $cid = $GLOBALS['customer_data']->get('country_id', $customer_details);
+        if ((int)$cid > 0) { $country_id = (int)$cid; }
+      }
+      {
         if ((int)$country_id > 0) {
           $zones = [];
           $zones_query = tep_db_query("SELECT zone_name FROM zones WHERE zone_country_id = " . (int)$country_id . " ORDER BY zone_name");
           while ($zones_values = tep_db_fetch_array($zones_query)) {
             $zones[] = ['id' => $zones_values['zone_name'], 'text' => $zones_values['zone_name']];
           }
+          if (!empty($zones)) { array_unshift($zones, ['id' => '', 'text' => 'Pilih provinsi']); }
         }
       }
 

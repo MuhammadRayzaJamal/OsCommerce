@@ -180,8 +180,12 @@
     ////
     // Creates a pull-down list of countries
     public function draw_country_list($name, $selected = '', $parameters = '') {
-      $countries = [['id' => '', 'text' => PULL_DOWN_DEFAULT]];
-      $countries_query = tep_db_query("SELECT countries_id, countries_name FROM countries");
+      // BilRay: negara utama toko (STORE_COUNTRY, Indonesia) tampil pertama dan terpilih secara bawaan
+      $main = defined('STORE_COUNTRY') ? (int)STORE_COUNTRY : 0;
+      $countries = [];
+      if ($main < 1) { $countries[] = ['id' => '', 'text' => PULL_DOWN_DEFAULT]; }
+      if (!tep_not_null($selected) && $main > 0) { $selected = $main; }
+      $countries_query = tep_db_query("SELECT countries_id, countries_name FROM countries ORDER BY (countries_id = " . $main . ") DESC, countries_name");
       while ($country = tep_db_fetch_array($countries_query)) {
         $countries[] = ['id' => $country['countries_id'], 'text' => $country['countries_name']];
       }
